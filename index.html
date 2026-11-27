@@ -201,7 +201,8 @@
 
         body.dark-mode .from-\[\#FFF5F8\],
         body.dark-mode .from-\[\#E8F8FF\],
-        body.dark-mode .from-\[\#F5ECFF\] {
+        body.dark-mode .from-\[\#F5ECFF\],
+        body.dark-mode .from-\[\#E8ECFF\] {
             --tw-gradient-from: #2F2544 !important;
         }
 
@@ -212,6 +213,7 @@
 
         body.dark-mode .bg-sky-50,
         body.dark-mode .bg-purple-50,
+        body.dark-mode .bg-indigo-50,
         body.dark-mode .bg-sky-100,
         body.dark-mode .bg-yellow-100 {
             background-color: #352B4D !important;
@@ -223,6 +225,7 @@
         body.dark-mode .bg-chibi-lilac,
         body.dark-mode .bg-sky-200,
         body.dark-mode .bg-purple-200,
+        body.dark-mode .bg-indigo-200,
         body.dark-mode .bg-pink-300 {
             color: #3E2723 !important;
         }
@@ -258,7 +261,7 @@
                     </div>
                     <p class="text-[11px] font-semibold text-chibi-softbrown flex items-center gap-1 mt-0.5">
                         <span class="w-2 h-2 rounded-full bg-emerald-400 border border-chibi-brown inline-block animate-pulse"></span>
-                        <span>Subuh & Maghrib</span>
+                        <span>Subuh, Maghrib & Isya</span>
                     </p>
                 </div>
             </div>
@@ -315,7 +318,7 @@
                     </div>
                     <div class="sm:col-span-6 text-center">
                         <span class="inline-flex items-center gap-1.5 bg-white/90 kawaii-border-sm px-3.5 py-1 rounded-full text-xs font-bold text-pink-500 mb-2">
-                            🌸 JADWAL SHOLAT SUBUH & MAGHRIB 🌸
+                            🌸 JADWAL SHOLAT SUBUH, MAGHRIB & ISYA 🌸
                         </span>
                         <h1 id="musholaName" contenteditable="true" spellcheck="false"
                             class="text-2xl sm:text-3xl font-bold text-chibi-brown tracking-wide px-3 py-1 rounded-2xl hover:bg-white/70 focus:bg-white focus:outline-none cursor-pointer"
@@ -384,25 +387,25 @@
                         <span class="w-9 h-9 rounded-2xl bg-chibi-pink border-2 border-chibi-brown flex items-center justify-center text-lg">🌟</span>
                         <div>
                             <h2 class="font-cute text-lg text-chibi-brown">Fokus Sholat Hari Ini</h2>
-                            <p id="dashboardTodaySubtext" class="text-xs font-semibold text-chibi-softbrown">Ceklis Subuh & Maghrib hari ini</p>
+                            <p id="dashboardTodaySubtext" class="text-xs font-semibold text-chibi-softbrown">Ceklis Subuh, Maghrib & Isya hari ini</p>
                         </div>
                     </div>
                     <span id="trackerCountBadge" class="font-cute text-xs bg-chibi-mint border-2 border-chibi-brown px-3 py-1 rounded-full">
-                        0 / 14 Sholat
+                        0 / 21 Sholat
                     </span>
                 </div>
-                <div id="todaySpotlightContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div id="todaySpotlightContainer" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                     <!-- Dirender via JS -->
                 </div>
             </div>
 
-            <!-- Bagian Rekap Santri Sudah Sholat Subuh & Maghrib -->
+            <!-- Bagian Rekap Santri Sudah Sholat Subuh, Maghrib & Isya -->
             <div class="kawaii-border rounded-3xl bg-white/95 p-5">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
                     <div class="flex items-center gap-2">
                         <span class="w-9 h-9 rounded-2xl bg-chibi-mint border-2 border-chibi-brown flex items-center justify-center text-lg">📋</span>
                         <div>
-                            <h2 class="font-cute text-lg text-chibi-brown">Rekap Santri Sudah Sholat Subuh & Maghrib</h2>
+                            <h2 class="font-cute text-lg text-chibi-brown">Rekap Santri Sudah Sholat Subuh, Maghrib & Isya</h2>
                             <p class="text-xs font-semibold text-chibi-softbrown">Lihat & tandai siapa saja yang sudah mengisi jadwal sholat</p>
                         </div>
                     </div>
@@ -448,7 +451,7 @@
         <div id="pageTasbih" class="hidden space-y-5">
             <div class="kawaii-border rounded-3xl bg-gradient-to-b from-[#FFF5F8] to-[#F3E8FF] p-6 text-center max-w-xl mx-auto relative">
                 <span class="inline-block bg-white border-2 border-chibi-brown font-cute text-xs px-3 py-1 rounded-full text-pink-500 mb-2">
-                    📿 Dzikir Ba'da Sholat Subuh & Maghrib
+                    📿 Dzikir Ba'da Sholat Subuh, Maghrib & Isya
                 </span>
                 <h2 class="font-cute text-2xl text-chibi-brown mb-2">Tasbih Mutiara Chibi</h2>
 
@@ -504,6 +507,16 @@
                     </p>
                     <p class="text-xs font-semibold text-chibi-softbrown">Artinya: "Ya Allah, dengan rahmat dan pertolongan-Mu kami memasuki waktu petang dan pagi..."</p>
                 </div>
+
+                <div class="bg-indigo-50 kawaii-border-sm rounded-2xl p-4">
+                    <span class="inline-block bg-indigo-200 border border-chibi-brown font-cute text-xs px-2.5 py-0.5 rounded-full mb-1.5">
+                        🌌 Doa Malam Setelah Isya
+                    </span>
+                    <p class="font-cute text-sm text-chibi-brown mb-1">
+                        "Bismika Allahumma ahyaa wa bismika amuut."
+                    </p>
+                    <p class="text-xs font-semibold text-chibi-softbrown">Artinya: "Dengan menyebut nama-Mu ya Allah, aku hidup dan dengan menyebut nama-Mu aku mati."</p>
+                </div>
             </div>
         </div>
 
@@ -533,13 +546,13 @@
 
     <script>
         const defaultScheduleData = [
-            { id: 'senin', day: 'Senin', badgeBg: 'bg-[#FFD1DC]', cardTint: 'bg-[#FFF5F7]', subuhTime: '04:15 WIB', subuhIcon: '🌷', subuhColor: '#FF8DA1', subuhDesc: 'Chibi muslimah mukena baby pink sakura.', maghribTime: '17:45 WIB', maghribIcon: '🌇', maghribColor: '#FFB7B2', maghribDesc: 'Chibi muslimah gamis peach senja.', checkedSubuh: false, checkedMaghrib: false },
-            { id: 'selasa', day: 'Selasa', badgeBg: 'bg-[#D8F3FF]', cardTint: 'bg-[#F4FBFF]', subuhTime: '04:15 WIB', subuhIcon: '💧', subuhColor: '#81D4FA', subuhDesc: 'Chibi muslimah wudhu fajar.', maghribTime: '17:45 WIB', maghribIcon: '🎀', maghribColor: '#F48FB1', maghribDesc: 'Chibi muslimah tersenyum di teras.', checkedSubuh: false, checkedMaghrib: false },
-            { id: 'rabu', day: 'Rabu', badgeBg: 'bg-[#D4F8E8]', cardTint: 'bg-[#F2FDF8]', subuhTime: '04:15 WIB', subuhIcon: '🤲', subuhColor: '#80CBC4', subuhDesc: 'Chibi muslimah berdoa khusyuk.', maghribTime: '17:45 WIB', maghribIcon: '🌙', maghribColor: '#CE93D8', maghribDesc: 'Chibi muslimah tas kelinci.', checkedSubuh: false, checkedMaghrib: false },
-            { id: 'kamis', day: 'Kamis', badgeBg: 'bg-[#FFF9E6]', cardTint: 'bg-[#FFFEF7]', subuhTime: '04:15 WIB', subuhIcon: '☀️', subuhColor: '#FFE082', subuhDesc: 'Chibi muslimah buka jendela.', maghribTime: '17:45 WIB', maghribIcon: '📿', maghribColor: '#B39DDB', maghribDesc: 'Chibi muslimah tasbih mutiara.', checkedSubuh: false, checkedMaghrib: false },
-            { id: 'jumat', day: 'Jumat', badgeBg: 'bg-[#E6D7FF]', cardTint: 'bg-[#FAF6FF]', subuhTime: '04:15 WIB', subuhIcon: '✨', subuhColor: '#FFF59D', subuhDesc: 'Chibi muslimah mukena putih bersih.', maghribTime: '17:45 WIB', maghribIcon: '🏮', maghribColor: '#FFAB91', maghribDesc: 'Chibi muslimah bawa lentera.', checkedSubuh: false, checkedMaghrib: false },
-            { id: 'sabtu', day: 'Sabtu', badgeBg: 'bg-[#FFE0CC]', cardTint: 'bg-[#FFF8F4]', subuhTime: '04:15 WIB', subuhIcon: '🐦', subuhColor: '#FFF176', subuhDesc: 'Chibi muslimah sapa burung.', maghribTime: '17:45 WIB', maghribIcon: '🤝', maghribColor: '#F8BBD0', maghribDesc: 'Chibi muslimah bersalaman.', checkedSubuh: false, checkedMaghrib: false },
-            { id: 'minggu', day: 'Minggu', badgeBg: 'bg-[#FFD1DC]', cardTint: 'bg-[#FFF5F8]', subuhTime: '04:15 WIB', subuhIcon: '🌱', subuhColor: '#A5D6A7', subuhDesc: 'Chibi muslimah siram bunga.', maghribTime: '17:45 WIB', maghribIcon: '⭐', maghribColor: '#9FA8DA', maghribDesc: 'Chibi muslimah malam berbintang.', checkedSubuh: false, checkedMaghrib: false }
+            { id: 'senin', day: 'Senin', badgeBg: 'bg-[#FFD1DC]', cardTint: 'bg-[#FFF5F7]', subuhTime: '04:15 WIB', subuhIcon: '🌷', subuhColor: '#FF8DA1', subuhDesc: 'Chibi muslimah mukena baby pink sakura.', maghribTime: '17:45 WIB', maghribIcon: '🌇', maghribColor: '#FFB7B2', maghribDesc: 'Chibi muslimah gamis peach senja.', isyaTime: '19:00 WIB', isyaIcon: '🌌', isyaColor: '#9FA8DA', isyaDesc: 'Chibi muslimah berdzikir malam tenang.', checkedSubuh: false, checkedMaghrib: false, checkedIsya: false },
+            { id: 'selasa', day: 'Selasa', badgeBg: 'bg-[#D8F3FF]', cardTint: 'bg-[#F4FBFF]', subuhTime: '04:15 WIB', subuhIcon: '💧', subuhColor: '#81D4FA', subuhDesc: 'Chibi muslimah wudhu fajar.', maghribTime: '17:45 WIB', maghribIcon: '🎀', maghribColor: '#F48FB1', maghribDesc: 'Chibi muslimah tersenyum di teras.', isyaTime: '19:00 WIB', isyaIcon: '✨', isyaColor: '#B39DDB', isyaDesc: 'Chibi muslimah mengaji malam syahdu.', checkedSubuh: false, checkedMaghrib: false, checkedIsya: false },
+            { id: 'rabu', day: 'Rabu', badgeBg: 'bg-[#D4F8E8]', cardTint: 'bg-[#F2FDF8]', subuhTime: '04:15 WIB', subuhIcon: '🤲', subuhColor: '#80CBC4', subuhDesc: 'Chibi muslimah berdoa khusyuk.', maghribTime: '17:45 WIB', maghribIcon: '🌙', maghribColor: '#CE93D8', maghribDesc: 'Chibi muslimah tas kelinci.', isyaTime: '19:00 WIB', isyaIcon: '📖', isyaColor: '#90CAF9', isyaDesc: 'Chibi muslimah murojaah surat pendek.', checkedSubuh: false, checkedMaghrib: false, checkedIsya: false },
+            { id: 'kamis', day: 'Kamis', badgeBg: 'bg-[#FFF9E6]', cardTint: 'bg-[#FFFEF7]', subuhTime: '04:15 WIB', subuhIcon: '☀️', subuhColor: '#FFE082', subuhDesc: 'Chibi muslimah buka jendela.', maghribTime: '17:45 WIB', maghribIcon: '📿', maghribColor: '#B39DDB', maghribDesc: 'Chibi muslimah tasbih mutiara.', isyaTime: '19:00 WIB', isyaIcon: '🕯️', isyaColor: '#CE93D8', isyaDesc: 'Chibi muslimah bershalawat malam Jumat.', checkedSubuh: false, checkedMaghrib: false, checkedIsya: false },
+            { id: 'jumat', day: 'Jumat', badgeBg: 'bg-[#E6D7FF]', cardTint: 'bg-[#FAF6FF]', subuhTime: '04:15 WIB', subuhIcon: '✨', subuhColor: '#FFF59D', subuhDesc: 'Chibi muslimah mukena putih bersih.', maghribTime: '17:45 WIB', maghribIcon: '🏮', maghribColor: '#FFAB91', maghribDesc: 'Chibi muslimah bawa lentera.', isyaTime: '19:00 WIB', isyaIcon: '🌟', isyaColor: '#9FA8DA', isyaDesc: 'Chibi muslimah tersenyum penuh berkah.', checkedSubuh: false, checkedMaghrib: false, checkedIsya: false },
+            { id: 'sabtu', day: 'Sabtu', badgeBg: 'bg-[#FFE0CC]', cardTint: 'bg-[#FFF8F4]', subuhTime: '04:15 WIB', subuhIcon: '🐦', subuhColor: '#FFF176', subuhDesc: 'Chibi muslimah sapa burung.', maghribTime: '17:45 WIB', maghribIcon: '🤝', maghribColor: '#F8BBD0', maghribDesc: 'Chibi muslimah bersalaman.', isyaTime: '19:00 WIB', isyaIcon: '💫', isyaColor: '#80CBC4', isyaDesc: 'Chibi muslimah berjamaah bersama teman.', checkedSubuh: false, checkedMaghrib: false, checkedIsya: false },
+            { id: 'minggu', day: 'Minggu', badgeBg: 'bg-[#FFD1DC]', cardTint: 'bg-[#FFF5F8]', subuhTime: '04:15 WIB', subuhIcon: '🌱', subuhColor: '#A5D6A7', subuhDesc: 'Chibi muslimah siram bunga.', maghribTime: '17:45 WIB', maghribIcon: '⭐', maghribColor: '#9FA8DA', maghribDesc: 'Chibi muslimah malam berbintang.', isyaTime: '19:00 WIB', isyaIcon: '🌙', isyaColor: '#B39DDB', isyaDesc: 'Chibi muslimah berdoa sebelum istirahat.', checkedSubuh: false, checkedMaghrib: false, checkedIsya: false }
         ];
 
         let scheduleData = [];
@@ -551,9 +564,9 @@
         const THEME_STORAGE_KEY = 'tema_mushola_chibi_v1';
 
         const defaultSantriData = [
-            { id: 1, name: 'Aisyah Putri', subuh: true, maghrib: true },
-            { id: 2, name: 'Fatimah Az-Zahra', subuh: true, maghrib: false },
-            { id: 3, name: 'Khadijah Nur', subuh: false, maghrib: false }
+            { id: 1, name: 'Aisyah Putri', subuh: true, maghrib: true, isya: true },
+            { id: 2, name: 'Fatimah Az-Zahra', subuh: true, maghrib: false, isya: false },
+            { id: 3, name: 'Khadijah Nur', subuh: false, maghrib: false, isya: false }
         ];
 
         function createMiniChibiSVG(hijabColor, accessoryEmoji) {
@@ -580,12 +593,30 @@
                 }
 
                 const saved = localStorage.getItem(STORAGE_KEY);
-                if (saved) scheduleData = JSON.parse(saved);
-                else scheduleData = JSON.parse(JSON.stringify(defaultScheduleData));
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    scheduleData = parsed.map((item, idx) => ({
+                        ...(defaultScheduleData[idx] || {}),
+                        ...item,
+                        isyaTime: item.isyaTime || (defaultScheduleData[idx]?.isyaTime ?? '19:00 WIB'),
+                        isyaIcon: item.isyaIcon || (defaultScheduleData[idx]?.isyaIcon ?? '🌌'),
+                        isyaColor: item.isyaColor || (defaultScheduleData[idx]?.isyaColor ?? '#9FA8DA'),
+                        isyaDesc: item.isyaDesc || (defaultScheduleData[idx]?.isyaDesc ?? 'Chibi muslimah berdzikir malam tenang.'),
+                        checkedIsya: Boolean(item.checkedIsya)
+                    }));
+                } else {
+                    scheduleData = JSON.parse(JSON.stringify(defaultScheduleData));
+                }
 
                 const savedSantri = localStorage.getItem(SANTRI_STORAGE_KEY);
-                if (savedSantri) santriList = JSON.parse(savedSantri);
-                else santriList = JSON.parse(JSON.stringify(defaultSantriData));
+                if (savedSantri) {
+                    santriList = JSON.parse(savedSantri).map(s => ({
+                        ...s,
+                        isya: Boolean(s.isya)
+                    }));
+                } else {
+                    santriList = JSON.parse(JSON.stringify(defaultSantriData));
+                }
 
                 const savedName = localStorage.getItem(MUSHOLA_NAME_KEY);
                 if (savedName) {
@@ -676,10 +707,25 @@
                         </button>
                     </div>
                     <div class="flex items-center gap-3">
-                        ${createMiniChibiSVG(todayItem.subuhColor, todayItem.maghribIcon)}
+                        ${createMiniChibiSVG(todayItem.maghribColor, todayItem.maghribIcon)}
                         <div>
                             <span contenteditable="true" onblur="updateTime(${todayIndex}, 'maghrib', this.innerText)" class="font-cute text-xl text-chibi-brown bg-white px-2.5 py-0.5 rounded-xl border-2 border-chibi-brown cursor-pointer">${todayItem.maghribTime}</span>
                             <p class="text-xs text-chibi-softbrown mt-1">${todayItem.maghribDesc}</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="kawaii-border-sm rounded-2xl bg-gradient-to-b from-[#E8ECFF] to-white p-4 flex flex-col justify-between">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="bg-indigo-200 border-2 border-chibi-brown font-cute text-xs px-3 py-0.5 rounded-full">🌌 Isya • ${todayItem.day}</span>
+                        <button onclick="toggleCheck(${todayIndex}, 'isya', event)" class="w-9 h-9 rounded-xl border-2 border-chibi-brown flex items-center justify-center text-base ${todayItem.checkedIsya ? 'bg-pink-300' : 'bg-white'}">
+                            ${todayItem.checkedIsya ? '💖' : '🤍'}
+                        </button>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        ${createMiniChibiSVG(todayItem.isyaColor, todayItem.isyaIcon)}
+                        <div>
+                            <span contenteditable="true" onblur="updateTime(${todayIndex}, 'isya', this.innerText)" class="font-cute text-xl text-chibi-brown bg-white px-2.5 py-0.5 rounded-xl border-2 border-chibi-brown cursor-pointer">${todayItem.isyaTime}</span>
+                            <p class="text-xs text-chibi-softbrown mt-1">${todayItem.isyaDesc}</p>
                         </div>
                     </div>
                 </div>
@@ -700,9 +746,13 @@
                         <span>🌅 Subuh: <b class="font-cute">${item.subuhTime}</b></span>
                         <button onclick="toggleCheck(${idx}, 'subuh', event)" class="px-2 py-0.5 rounded-lg border border-chibi-brown text-xs ${item.checkedSubuh ? 'bg-pink-300' : 'bg-white'}">${item.checkedSubuh ? '💖 Selesai' : '🤍 Belum'}</button>
                     </div>
-                    <div class="flex justify-between items-center text-xs font-semibold py-1 mt-1">
+                    <div class="flex justify-between items-center text-xs font-semibold py-1 border-b border-gray-200 mt-1">
                         <span>🌙 Maghrib: <b class="font-cute">${item.maghribTime}</b></span>
                         <button onclick="toggleCheck(${idx}, 'maghrib', event)" class="px-2 py-0.5 rounded-lg border border-chibi-brown text-xs ${item.checkedMaghrib ? 'bg-pink-300' : 'bg-white'}">${item.checkedMaghrib ? '💖 Selesai' : '🤍 Belum'}</button>
+                    </div>
+                    <div class="flex justify-between items-center text-xs font-semibold py-1 mt-1">
+                        <span>🌌 Isya: <b class="font-cute">${item.isyaTime}</b></span>
+                        <button onclick="toggleCheck(${idx}, 'isya', event)" class="px-2 py-0.5 rounded-lg border border-chibi-brown text-xs ${item.checkedIsya ? 'bg-pink-300' : 'bg-white'}">${item.checkedIsya ? '💖 Selesai' : '🤍 Belum'}</button>
                     </div>
                 </div>`;
             });
@@ -710,8 +760,8 @@
 
             // Update Progress Badge
             let completed = 0;
-            scheduleData.forEach(i => { if (i.checkedSubuh) completed++; if (i.checkedMaghrib) completed++; });
-            document.getElementById('trackerCountBadge').innerText = `${completed} / 14 Sholat`;
+            scheduleData.forEach(i => { if (i.checkedSubuh) completed++; if (i.checkedMaghrib) completed++; if (i.checkedIsya) completed++; });
+            document.getElementById('trackerCountBadge').innerText = `${completed} / 21 Sholat`;
 
             // Render Rekap Santri
             renderSantriRecap();
@@ -731,29 +781,34 @@
 
             let html = '';
             santriList.forEach((santri, idx) => {
-                const bothDone = santri.subuh && santri.maghrib;
+                const allDone = santri.subuh && santri.maghrib && santri.isya;
                 html += `
-                <div class="kawaii-border-sm rounded-2xl ${bothDone ? 'bg-[#F2FDF8]' : 'bg-[#FFF9FB]'} p-3 flex flex-col justify-between gap-2">
+                <div class="kawaii-border-sm rounded-2xl ${allDone ? 'bg-[#F2FDF8]' : 'bg-[#FFF9FB]'} p-3 flex flex-col justify-between gap-2">
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2">
                             <span class="w-7 h-7 rounded-full bg-chibi-lilac border border-chibi-brown flex items-center justify-center text-xs font-cute font-bold">
                                 ${idx + 1}
                             </span>
                             <span class="font-cute text-sm text-chibi-brown font-bold">${santri.name}</span>
-                            ${bothDone ? '<span class="text-xs" title="Lengkap Subuh & Maghrib">🌟</span>' : ''}
+                            ${allDone ? '<span class="text-xs" title="Lengkap Subuh, Maghrib & Isya">🌟</span>' : ''}
                         </div>
                         <button onclick="removeSantri(${santri.id})" class="text-xs text-red-400 hover:text-red-600 font-bold px-1.5" title="Hapus santri">✕</button>
                     </div>
-                    <div class="grid grid-cols-2 gap-2 pt-1">
+                    <div class="grid grid-cols-3 gap-1.5 pt-1">
                         <button onclick="toggleSantriSholat(${santri.id}, 'subuh')" 
-                            class="border-2 border-chibi-brown rounded-xl py-1 px-2 font-cute text-xs flex items-center justify-center gap-1 transition ${santri.subuh ? 'bg-sky-200 text-chibi-brown' : 'bg-white text-gray-400'}">
+                            class="border-2 border-chibi-brown rounded-xl py-1 px-1.5 font-cute text-[11px] flex items-center justify-center gap-1 transition ${santri.subuh ? 'bg-sky-200 text-chibi-brown' : 'bg-white text-gray-400'}">
                             <span>🌅 Subuh</span>
                             <span>${santri.subuh ? '✅' : '⬜'}</span>
                         </button>
                         <button onclick="toggleSantriSholat(${santri.id}, 'maghrib')" 
-                            class="border-2 border-chibi-brown rounded-xl py-1 px-2 font-cute text-xs flex items-center justify-center gap-1 transition ${santri.maghrib ? 'bg-purple-200 text-chibi-brown' : 'bg-white text-gray-400'}">
+                            class="border-2 border-chibi-brown rounded-xl py-1 px-1.5 font-cute text-[11px] flex items-center justify-center gap-1 transition ${santri.maghrib ? 'bg-purple-200 text-chibi-brown' : 'bg-white text-gray-400'}">
                             <span>🌙 Maghrib</span>
                             <span>${santri.maghrib ? '✅' : '⬜'}</span>
+                        </button>
+                        <button onclick="toggleSantriSholat(${santri.id}, 'isya')" 
+                            class="border-2 border-chibi-brown rounded-xl py-1 px-1.5 font-cute text-[11px] flex items-center justify-center gap-1 transition ${santri.isya ? 'bg-indigo-200 text-chibi-brown' : 'bg-white text-gray-400'}">
+                            <span>🌌 Isya</span>
+                            <span>${santri.isya ? '✅' : '⬜'}</span>
                         </button>
                     </div>
                 </div>`;
@@ -772,7 +827,8 @@
                 id: Date.now(),
                 name: name,
                 subuh: false,
-                maghrib: false
+                maghrib: false,
+                isya: false
             });
             input.value = '';
             saveState(`Santri "${name}" ditambahkan! ✨`);
@@ -783,7 +839,8 @@
             const santri = santriList.find(s => s.id === id);
             if (!santri) return;
             santri[type] = !santri[type];
-            saveState(`Status ${type} ${santri.name} diperbarui! 💖`);
+            const label = type === 'subuh' ? 'Subuh' : type === 'maghrib' ? 'Maghrib' : 'Isya';
+            saveState(`Status ${label} ${santri.name} diperbarui! 💖`);
             renderSantriRecap();
         }
 
@@ -794,18 +851,34 @@
         }
 
         function updateTime(index, type, val) {
-            const cleaned = val.trim() || (type === 'subuh' ? '04:15 WIB' : '17:45 WIB');
+            const fallback = type === 'subuh' ? `04:15 ${selectedTimezone}` : type === 'maghrib' ? `17:45 ${selectedTimezone}` : `19:00 ${selectedTimezone}`;
+            const cleaned = val.trim() || fallback;
             if (type === 'subuh') scheduleData[index].subuhTime = cleaned;
-            else scheduleData[index].maghribTime = cleaned;
+            else if (type === 'maghrib') scheduleData[index].maghribTime = cleaned;
+            else scheduleData[index].isyaTime = cleaned;
             saveState('Jam sholat diperbarui!');
             renderApp();
+            updateClockAndCountdown();
         }
 
         function toggleCheck(index, type, event) {
             if (type === 'subuh') scheduleData[index].checkedSubuh = !scheduleData[index].checkedSubuh;
-            else scheduleData[index].checkedMaghrib = !scheduleData[index].checkedMaghrib;
+            else if (type === 'maghrib') scheduleData[index].checkedMaghrib = !scheduleData[index].checkedMaghrib;
+            else scheduleData[index].checkedIsya = !scheduleData[index].checkedIsya;
             saveState('Progress sholat dicatat! 💖');
             renderApp();
+        }
+
+        function changeTimezone(tz) {
+            selectedTimezone = tz;
+            scheduleData.forEach(item => {
+                item.subuhTime = item.subuhTime.replace(/\b(WIB|WITA|WIT)\b/, tz);
+                item.maghribTime = item.maghribTime.replace(/\b(WIB|WITA|WIT)\b/, tz);
+                item.isyaTime = item.isyaTime.replace(/\b(WIB|WITA|WIT)\b/, tz);
+            });
+            saveState(`Zona waktu diubah ke ${tz} 🕰️`);
+            renderApp();
+            updateClockAndCountdown();
         }
 
         function switchPage(page) {
@@ -834,12 +907,62 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
+        function parseTimeToDate(timeStr, baseDate) {
+            const match = String(timeStr || '').match(/(\d{1,2}):(\d{2})/);
+            if (!match) return null;
+            const d = new Date(baseDate);
+            d.setHours(parseInt(match[1], 10), parseInt(match[2], 10), 0, 0);
+            return d;
+        }
+
         function updateClockAndCountdown() {
             const now = new Date();
             const todayName = getTodayIndonesianName();
             document.getElementById('liveClock').innerText = `${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}:${String(now.getSeconds()).padStart(2,'0')} ${selectedTimezone}`;
             document.getElementById('liveDayBadge').innerText = `🌸 Hari Ini: ${todayName}`;
             document.getElementById('liveDateText').innerText = now.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+
+            let todayIndex = scheduleData.findIndex(d => d.day.toLowerCase() === todayName.toLowerCase());
+            if (todayIndex === -1) todayIndex = 0;
+            const todayItem = scheduleData[todayIndex];
+            if (!todayItem) return;
+
+            const prayers = [
+                { name: 'Sholat Subuh', timeStr: todayItem.subuhTime },
+                { name: 'Sholat Maghrib', timeStr: todayItem.maghribTime },
+                { name: 'Sholat Isya', timeStr: todayItem.isyaTime }
+            ];
+
+            let nextPrayer = null;
+            let nextTargetDate = null;
+
+            for (const p of prayers) {
+                const target = parseTimeToDate(p.timeStr, now);
+                if (target && target > now) {
+                    nextPrayer = p;
+                    nextTargetDate = target;
+                    break;
+                }
+            }
+
+            if (!nextPrayer) {
+                const tomorrowIndex = (todayIndex + 1) % scheduleData.length;
+                const tomorrowSubuh = scheduleData[tomorrowIndex]?.subuhTime || '04:15 WIB';
+                const tomorrow = new Date(now);
+                tomorrow.setDate(tomorrow.getDate() + 1);
+                nextPrayer = { name: 'Sholat Subuh (Besok)', timeStr: tomorrowSubuh };
+                nextTargetDate = parseTimeToDate(tomorrowSubuh, tomorrow);
+            }
+
+            if (nextPrayer && nextTargetDate) {
+                const diffSec = Math.max(0, Math.floor((nextTargetDate - now) / 1000));
+                const hrs = Math.floor(diffSec / 3600);
+                const mins = Math.floor((diffSec % 3600) / 60);
+                const secs = diffSec % 60;
+                const shortTime = (nextPrayer.timeStr.match(/\d{1,2}:\d{2}/) || [nextPrayer.timeStr])[0];
+                document.getElementById('nextPrayerName').innerText = `${nextPrayer.name} (${shortTime})`;
+                document.getElementById('nextPrayerCountdown').innerText = `${String(hrs).padStart(2,'0')} jam ${String(mins).padStart(2,'0')} menit ${String(secs).padStart(2,'0')} detik lagi`;
+            }
         }
 
         let tasbihCount = 0;
@@ -883,8 +1006,8 @@
         }
 
         function copyScheduleToClipboard() {
-            let text = `🌸 *JADWAL SHOLAT SUBUH & MAGHRIB* 🌸\n\n`;
-            scheduleData.forEach(i => { text += `✨ *${i.day}* | Subuh: ${i.subuhTime} | Maghrib: ${i.maghribTime}\n`; });
+            let text = `🌸 *JADWAL SHOLAT SUBUH, MAGHRIB & ISYA* 🌸\n\n`;
+            scheduleData.forEach(i => { text += `✨ *${i.day}* | Subuh: ${i.subuhTime} | Maghrib: ${i.maghribTime} | Isya: ${i.isyaTime}\n`; });
             const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
             document.execCommand('copy'); document.body.removeChild(ta);
             showToast('Jadwal disalin ke clipboard! 📋');
@@ -902,6 +1025,7 @@
         window.onload = function() {
             loadState();
             renderApp();
+            updateClockAndCountdown();
             setInterval(updateClockAndCountdown, 1000);
         };
     </script>
