@@ -4,6 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jadwal Sholat Mushola & Tasbih - Chibi Muslimah Cute</title>
+    <!-- PWA Metadata & Manifest -->
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#FFD1DC">
+    <meta name="description" content="Aplikasi jadwal sholat Subuh, Maghrib & Isya, rekap santri, tasbih digital, dan doa harian bertema Chibi Muslimah Cute.">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Jadwal Sholat">
+    <link rel="icon" type="image/png" href="./icons/icon-192.png">
+    <link rel="apple-touch-icon" href="./icons/icon-192.png">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Fredoka & Quicksand -->
@@ -277,6 +286,10 @@
             </div>
 
             <div class="flex items-center gap-1.5">
+                <button onclick="installPWA()" id="pwaInstallBtn" class="hidden kawaii-border-sm kawaii-btn bg-chibi-mint text-chibi-brown font-cute text-xs px-2.5 py-1.5 rounded-xl flex items-center gap-1 cursor-pointer" title="Install Aplikasi ke Layar Utama">
+                    <span>📲</span>
+                    <span class="hidden md:inline">Install</span>
+                </button>
                 <button onclick="toggleTheme()" id="themeToggleBtn" class="kawaii-border-sm kawaii-btn bg-chibi-lilac text-chibi-brown font-cute text-xs px-2.5 py-1.5 rounded-xl flex items-center gap-1 cursor-pointer" title="Ganti Mode Siang / Malam">
                     <span id="themeIcon">🌙</span>
                     <span id="themeLabel" class="hidden md:inline">Dark</span>
@@ -1022,10 +1035,45 @@
             toastTimer = setTimeout(() => t.classList.add('translate-y-24', 'opacity-0'), 2300);
         }
 
+        let deferredInstallPrompt = null;
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredInstallPrompt = e;
+            const btn = document.getElementById('pwaInstallBtn');
+            if (btn) btn.classList.remove('hidden');
+        });
+
+        window.addEventListener('appinstalled', () => {
+            deferredInstallPrompt = null;
+            const btn = document.getElementById('pwaInstallBtn');
+            if (btn) btn.classList.add('hidden');
+            showToast('Aplikasi berhasil diinstall! 📲✨');
+        });
+
+        async function installPWA() {
+            if (!deferredInstallPrompt) return;
+            deferredInstallPrompt.prompt();
+            const { outcome } = await deferredInstallPrompt.userChoice;
+            if (outcome === 'accepted') {
+                showToast('Menginstall aplikasi... 🌸');
+            }
+            deferredInstallPrompt = null;
+            const btn = document.getElementById('pwaInstallBtn');
+            if (btn) btn.classList.add('hidden');
+        }
+
+        function registerServiceWorker() {
+            if ('serviceWorker' in navigator) {
+                navigator.serviceWorker.register('./sw.js').catch(() => {});
+            }
+        }
+
         window.onload = function() {
             loadState();
             renderApp();
             updateClockAndCountdown();
+            registerServiceWorker();
             setInterval(updateClockAndCountdown, 1000);
         };
     </script>
