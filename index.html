@@ -24,11 +24,11 @@
                             deeppink: '#F5C6D6',
                             lilac: '#F3ECF9',
                             deeplilac: '#DCC8EE',
-                            mint: '#F5EFFB',
-                            deepmint: '#DCC8EE',
+                            mint: '#E8F7F4',
+                            deepmint: '#BDE5DD',
                             cream: '#FFFCFD',
                             peach: '#FDF2F6',
-                            sky: '#F7F3FB'
+                            sky: '#EDF9F7'
                         }
                     },
                     fontFamily: {
@@ -54,7 +54,7 @@
         body {
             font-family: 'Quicksand', sans-serif;
             color: #675264;
-            background: linear-gradient(135deg, #FFFFFF 0%, #FDF2F6 45%, #F4EEFA 100%);
+            background: linear-gradient(135deg, #FFFFFF 0%, #FDF2F6 35%, #F4EEFA 70%, #EAF8F5 100%);
             min-height: 100vh;
             overflow-x: hidden;
             transition: background 0.3s ease, color 0.3s ease;
@@ -62,7 +62,7 @@
 
         html.dark body {
             color: #F4E9F5;
-            background: linear-gradient(135deg, #1E161E 0%, #261B27 50%, #211829 100%);
+            background: linear-gradient(135deg, #1E161E 0%, #241B27 50%, #172323 100%);
         }
 
         h1, h2, h3, .font-cute {
@@ -165,13 +165,13 @@
             color: #F5E6EC !important;
         }
 
-        /* Light Mode: Ultra-Soft Powdery Pink, Lavender & White Overrides */
-        html:not(.dark) .bg-sky-50 { background-color: #FFF9FB !important; }
+        /* Light Mode: Ultra-Soft Powdery Pink, Lavender, Tosca & White Overrides */
+        html:not(.dark) .bg-sky-50 { background-color: #F2FAF8 !important; }
         html:not(.dark) .bg-purple-50 { background-color: #F8F5FC !important; }
-        html:not(.dark) .bg-sky-100,
+        html:not(.dark) .bg-sky-100 { background-color: #E6F6F3 !important; color: #546E6A !important; }
         html:not(.dark) .bg-yellow-100 { background-color: #FDF2F6 !important; color: #675264 !important; }
         html:not(.dark) .bg-yellow-100:hover { background-color: #FCEAF0 !important; }
-        html:not(.dark) .bg-sky-200 { background-color: #FCEAF0 !important; color: #675264 !important; }
+        html:not(.dark) .bg-sky-200 { background-color: #DCF2EE !important; color: #546E6A !important; }
         html:not(.dark) .bg-purple-200 { background-color: #EFE8F8 !important; color: #675264 !important; }
         html:not(.dark) .bg-pink-300 { background-color: #FADCE7 !important; color: #675264 !important; }
         html:not(.dark) .bg-pink-400 { background-color: #EBDDF6 !important; color: #675264 !important; }
@@ -181,14 +181,14 @@
         html:not(.dark) .text-purple-600 { color: #8F74AA !important; }
         html:not(.dark) .border-chibi-brown { border-color: #DFC6DC !important; }
         html:not(.dark) .kawaii-header-grad {
-            background: linear-gradient(90deg, #FFFFFF 0%, #FDF2F6 50%, #F4EEFA 100%) !important;
+            background: linear-gradient(90deg, #EAF8F5 0%, #FDF2F6 50%, #F4EEFA 100%) !important;
         }
         html:not(.dark) .kawaii-countdown-grad,
         html:not(.dark) .kawaii-tasbih-grad {
             background: linear-gradient(135deg, #FFFFFF 0%, #F5EFFB 100%) !important;
         }
         html:not(.dark) .kawaii-spotlight-subuh {
-            background: linear-gradient(180deg, #FFF9FB 0%, #FFFFFF 100%) !important;
+            background: linear-gradient(180deg, #EDF9F7 0%, #FFFFFF 100%) !important;
         }
         html:not(.dark) .kawaii-spotlight-maghrib {
             background: linear-gradient(180deg, #F5EFFB 0%, #FFFFFF 100%) !important;
@@ -197,7 +197,7 @@
             background-color: #FFFCFD !important;
         }
         html:not(.dark) .day-card-badge {
-            background: linear-gradient(90deg, #FCEAF0 0%, #F3ECF9 100%) !important;
+            background: linear-gradient(90deg, #FCEAF0 0%, #F3ECF9 50%, #E8F7F4 100%) !important;
         }
 
         /* Dark Mode Surface & Color Overrides */
@@ -209,11 +209,11 @@
         html.dark .bg-white\/90 { background-color: rgba(54, 38, 47, 0.92) !important; }
         html.dark .bg-white\/85 { background-color: rgba(33, 23, 29, 0.88) !important; }
         html.dark .bg-chibi-pink { background-color: #5E3B4C !important; color: #F5E6EC !important; }
-        html.dark .bg-chibi-mint { background-color: #4D313F !important; color: #F5E6EC !important; }
+        html.dark .bg-chibi-mint { background-color: #223D3A !important; color: #DCEFEB !important; }
         html.dark .bg-chibi-cream { background-color: #36252F !important; color: #F5E6EC !important; }
-        html.dark .bg-sky-50 { background-color: #30212A !important; }
-        html.dark .bg-sky-100 { background-color: #422B38 !important; color: #F5E6EC !important; }
-        html.dark .bg-sky-200 { background-color: #5E3B4C !important; color: #F5E6EC !important; }
+        html.dark .bg-sky-50 { background-color: #1D312F !important; }
+        html.dark .bg-sky-100 { background-color: #26423F !important; color: #DCEFEB !important; }
+        html.dark .bg-sky-200 { background-color: #2D4E4A !important; color: #DCEFEB !important; }
         html.dark .bg-purple-50 { background-color: #30212A !important; }
         html.dark .bg-purple-200 { background-color: #5E3B4C !important; color: #F5E6EC !important; }
         html.dark .bg-yellow-100 { background-color: #422B38 !important; }
@@ -226,7 +226,7 @@
         html.dark .border-gray-200 { border-color: #4A3340 !important; }
 
         html.dark .kawaii-header-grad {
-            background: linear-gradient(90deg, #261B22 0%, #33222C 50%, #261B22 100%) !important;
+            background: linear-gradient(90deg, #1E3230 0%, #33222C 50%, #281E2E 100%) !important;
         }
         html.dark .kawaii-countdown-grad {
             background: linear-gradient(90deg, #2E1F28 0%, #261B22 100%) !important;
@@ -235,7 +235,7 @@
             background: linear-gradient(180deg, #2E1F28 0%, #241920 100%) !important;
         }
         html.dark .kawaii-spotlight-subuh {
-            background: linear-gradient(180deg, #33222C 0%, #2A1E25 100%) !important;
+            background: linear-gradient(180deg, #1E3331 0%, #2A1E25 100%) !important;
         }
         html.dark .kawaii-spotlight-maghrib {
             background: linear-gradient(180deg, #3A2632 0%, #2A1E25 100%) !important;
