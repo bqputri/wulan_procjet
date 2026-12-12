@@ -226,23 +226,10 @@
 
     <nav class="sticky top-0 z-40 backdrop-blur-md bg-white/85 border-b-3 border-chibi-brown px-3 sm:px-6 py-2.5 shadow-sm">
         <div class="max-w-6xl mx-auto flex items-center justify-between gap-2">
-            <div class="flex items-center gap-2.5">
-                <div class="w-10 h-10 rounded-2xl bg-chibi-pink kawaii-border-sm flex items-center justify-center text-xl flex-shrink-0">
-                    🕌
-                </div>
-                <div>
-                    <div class="flex items-center gap-1.5">
-                        <span class="font-cute text-sm sm:text-base text-chibi-brown font-bold leading-none" id="topBarMusholaName">Mushola Al-Ukhuwah</span>
-                        <span class="bg-chibi-mint border border-chibi-brown text-[10px] font-cute px-2 py-0.5 rounded-full">
-                            🌸 Cute Chibi
-                        </span>
-                    </div>
-                    <p class="text-[11px] font-semibold text-chibi-softbrown flex items-center gap-1 mt-0.5">
-                        <span class="w-2 h-2 rounded-full bg-emerald-400 border border-chibi-brown inline-block animate-pulse"></span>
-                        <span>Subuh & Maghrib</span>
-                    </p>
-                </div>
-            </div>
+            <button onclick="switchPage('dashboard')" class="w-10 h-10 rounded-2xl bg-chibi-pink kawaii-border-sm kawaii-btn flex items-center justify-center text-xl flex-shrink-0 cursor-pointer" title="Mushola Al-Ukhuwah" aria-label="Logo Mushola">
+                🕌
+            </button>
+            <span class="hidden" id="topBarMusholaName">Mushola Al-Ukhuwah</span>
 
             <!-- Tab Menu Navigasi Desktop -->
             <div class="hidden sm:flex items-center gap-2">
