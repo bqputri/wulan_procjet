@@ -22,13 +22,13 @@
                             softbrown: '#9E7F8C',
                             pink: '#FCEAF0',
                             deeppink: '#F5C6D6',
-                            lilac: '#FDF3F7',
-                            deeplilac: '#F5C6D6',
-                            mint: '#FDF3F7',
-                            deepmint: '#F5C6D6',
+                            lilac: '#F3ECF9',
+                            deeplilac: '#DCC8EE',
+                            mint: '#F5EFFB',
+                            deepmint: '#DCC8EE',
                             cream: '#FFFCFD',
                             peach: '#FDF2F6',
-                            sky: '#FFF9FB'
+                            sky: '#F7F3FB'
                         }
                     },
                     fontFamily: {
@@ -42,27 +42,27 @@
 
     <style>
         :root {
-            --outline-brown: #E8C8D4;
-            --shadow-color: #F4DFE7;
+            --outline-brown: #DFC6DC;
+            --shadow-color: #EFE0EE;
         }
 
         html.dark {
-            --outline-brown: #7A5465;
-            --shadow-color: #3D2732;
+            --outline-brown: #8B6C8E;
+            --shadow-color: #3D2B42;
         }
 
         body {
             font-family: 'Quicksand', sans-serif;
-            color: #6D545E;
-            background: linear-gradient(135deg, #FFFFFF 0%, #FFF9FB 55%, #FDF2F6 100%);
+            color: #675264;
+            background: linear-gradient(135deg, #FFFFFF 0%, #FDF2F6 45%, #F4EEFA 100%);
             min-height: 100vh;
             overflow-x: hidden;
             transition: background 0.3s ease, color 0.3s ease;
         }
 
         html.dark body {
-            color: #F5E6EC;
-            background: linear-gradient(135deg, #1E161B 0%, #261B22 50%, #1F171C 100%);
+            color: #F4E9F5;
+            background: linear-gradient(135deg, #1E161E 0%, #261B27 50%, #211829 100%);
         }
 
         h1, h2, h3, .font-cute {
@@ -165,39 +165,39 @@
             color: #F5E6EC !important;
         }
 
-        /* Light Mode: Ultra-Soft Powdery Pink & White Overrides */
-        html:not(.dark) .bg-sky-50,
-        html:not(.dark) .bg-purple-50 { background-color: #FFF9FB !important; }
+        /* Light Mode: Ultra-Soft Powdery Pink, Lavender & White Overrides */
+        html:not(.dark) .bg-sky-50 { background-color: #FFF9FB !important; }
+        html:not(.dark) .bg-purple-50 { background-color: #F8F5FC !important; }
         html:not(.dark) .bg-sky-100,
-        html:not(.dark) .bg-yellow-100 { background-color: #FDF2F6 !important; color: #6D545E !important; }
+        html:not(.dark) .bg-yellow-100 { background-color: #FDF2F6 !important; color: #675264 !important; }
         html:not(.dark) .bg-yellow-100:hover { background-color: #FCEAF0 !important; }
-        html:not(.dark) .bg-sky-200,
-        html:not(.dark) .bg-purple-200 { background-color: #FCEAF0 !important; color: #6D545E !important; }
-        html:not(.dark) .bg-pink-300 { background-color: #FADCE7 !important; color: #6D545E !important; }
-        html:not(.dark) .bg-pink-400 { background-color: #F2C8D7 !important; color: #6D545E !important; }
-        html:not(.dark) .ring-pink-400 { --tw-ring-color: #F2C8D7 !important; }
+        html:not(.dark) .bg-sky-200 { background-color: #FCEAF0 !important; color: #675264 !important; }
+        html:not(.dark) .bg-purple-200 { background-color: #EFE8F8 !important; color: #675264 !important; }
+        html:not(.dark) .bg-pink-300 { background-color: #FADCE7 !important; color: #675264 !important; }
+        html:not(.dark) .bg-pink-400 { background-color: #EBDDF6 !important; color: #675264 !important; }
+        html:not(.dark) .ring-pink-400 { --tw-ring-color: #DFCEE8 !important; }
         html:not(.dark) .text-pink-500,
-        html:not(.dark) .text-pink-600,
-        html:not(.dark) .text-purple-600 { color: #B87B93 !important; }
-        html:not(.dark) .border-chibi-brown { border-color: #E8C8D4 !important; }
+        html:not(.dark) .text-pink-600 { color: #B47C94 !important; }
+        html:not(.dark) .text-purple-600 { color: #8F74AA !important; }
+        html:not(.dark) .border-chibi-brown { border-color: #DFC6DC !important; }
         html:not(.dark) .kawaii-header-grad {
-            background: linear-gradient(90deg, #FFFFFF 0%, #FFF9FB 55%, #FDF2F6 100%) !important;
+            background: linear-gradient(90deg, #FFFFFF 0%, #FDF2F6 50%, #F4EEFA 100%) !important;
         }
         html:not(.dark) .kawaii-countdown-grad,
         html:not(.dark) .kawaii-tasbih-grad {
-            background: linear-gradient(135deg, #FFFFFF 0%, #FDF4F7 100%) !important;
+            background: linear-gradient(135deg, #FFFFFF 0%, #F5EFFB 100%) !important;
         }
         html:not(.dark) .kawaii-spotlight-subuh {
             background: linear-gradient(180deg, #FFF9FB 0%, #FFFFFF 100%) !important;
         }
         html:not(.dark) .kawaii-spotlight-maghrib {
-            background: linear-gradient(180deg, #FDF4F7 0%, #FFFFFF 100%) !important;
+            background: linear-gradient(180deg, #F5EFFB 0%, #FFFFFF 100%) !important;
         }
         html:not(.dark) .day-card-tint {
             background-color: #FFFCFD !important;
         }
         html:not(.dark) .day-card-badge {
-            background-color: #FCEAF0 !important;
+            background: linear-gradient(90deg, #FCEAF0 0%, #F3ECF9 100%) !important;
         }
 
         /* Dark Mode Surface & Color Overrides */
@@ -331,9 +331,9 @@
                     <div class="sm:col-span-3 flex justify-center">
                         <div class="w-24 h-24 sm:w-32 sm:h-32 animate-float" style="animation-delay: 1.5s;">
                             <svg viewBox="0 0 200 200" class="w-full h-full sticker-svg">
-                                <circle cx="100" cy="105" r="76" fill="#FFF9FB" stroke="#8C6876" stroke-width="4"/>
-                                <path d="M48 175 C50 115 70 95 100 95 C130 95 150 115 152 175 Z" fill="#F8DCE6" stroke="#8C6876" stroke-width="4" stroke-linejoin="round"/>
-                                <circle cx="100" cy="88" r="46" fill="#F8DCE6" stroke="#8C6876" stroke-width="4"/>
+                                <circle cx="100" cy="105" r="76" fill="#F4EEFA" stroke="#85718E" stroke-width="4"/>
+                                <path d="M48 175 C50 115 70 95 100 95 C130 95 150 115 152 175 Z" fill="#EAE0F6" stroke="#85718E" stroke-width="4" stroke-linejoin="round"/>
+                                <circle cx="100" cy="88" r="46" fill="#EAE0F6" stroke="#85718E" stroke-width="4"/>
                                 <circle cx="100" cy="90" r="35" fill="#FFF5EE" stroke="#5D4037" stroke-width="4"/>
                                 <ellipse cx="84" cy="92" rx="6.5" ry="7.5" fill="#5D4037"/>
                                 <circle cx="82" cy="89" r="2.8" fill="#FFFFFF"/>
