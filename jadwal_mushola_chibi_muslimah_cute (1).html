@@ -263,18 +263,18 @@
 
             <!-- Tab Menu Navigasi Desktop -->
             <div class="hidden sm:flex items-center gap-2">
-                <button onclick="switchPage('dashboard')" id="deskTab-dashboard" class="nav-tab-active kawaii-border-sm px-4 py-1.5 rounded-2xl font-cute text-xs bg-white text-chibi-brown flex items-center gap-1.5 transition">
-                    <span>🏠</span> Dashboard Utama
+                <button onclick="switchPage('dashboard')" id="deskTab-dashboard" class="nav-tab-active kawaii-border-sm w-10 h-10 rounded-2xl text-lg bg-white text-chibi-brown flex items-center justify-center transition cursor-pointer" title="Dashboard Utama" aria-label="Dashboard Utama">
+                    🏠
                 </button>
-                <button onclick="switchPage('tasbih')" id="deskTab-tasbih" class="kawaii-border-sm px-4 py-1.5 rounded-2xl font-cute text-xs bg-white text-chibi-brown flex items-center gap-1.5 transition">
-                    <span>📿</span> Tasbih & Doa Harian
+                <button onclick="switchPage('tasbih')" id="deskTab-tasbih" class="kawaii-border-sm w-10 h-10 rounded-2xl text-lg bg-white text-chibi-brown flex items-center justify-center transition cursor-pointer" title="Tasbih & Doa Harian" aria-label="Tasbih & Doa Harian">
+                    📿
                 </button>
             </div>
 
             <div class="flex items-center gap-1.5">
-                <button id="themeToggleBtn" onclick="toggleTheme()" class="kawaii-border-sm kawaii-btn bg-chibi-cream text-chibi-brown font-cute text-xs rounded-xl px-2.5 py-1.5 flex items-center gap-1 cursor-pointer" title="Ganti Mode Terang / Gelap" aria-label="Toggle Dark and Light Mode">
+                <button id="themeToggleBtn" onclick="toggleTheme()" class="kawaii-border-sm kawaii-btn bg-chibi-cream text-chibi-brown text-base rounded-xl w-9 h-9 flex items-center justify-center cursor-pointer" title="Ganti Mode Terang / Gelap" aria-label="Toggle Dark and Light Mode">
                     <span id="themeToggleIcon">🌙</span>
-                    <span id="themeToggleText" class="hidden md:inline">Dark</span>
+                    <span id="themeToggleText" class="hidden">Dark</span>
                 </button>
                 <select id="timezoneSelect" onchange="changeTimezone(this.value)" class="kawaii-border-sm bg-chibi-cream text-chibi-brown font-cute text-xs rounded-xl px-2 py-1.5 focus:outline-none cursor-pointer">
                     <option value="WIB">WIB</option>
@@ -567,13 +567,11 @@
     <!-- Bottom Navigation Bar Mobile -->
     <nav class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t-3 border-chibi-brown px-3 py-2 shadow-lg">
         <div class="max-w-md mx-auto grid grid-cols-2 gap-2">
-            <button onclick="switchPage('dashboard')" id="mobTab-dashboard" class="nav-tab-active kawaii-border-sm rounded-2xl py-2 flex flex-col items-center justify-center bg-white text-chibi-brown">
-                <span class="text-lg">🏠</span>
-                <span class="font-cute text-xs mt-0.5">Dashboard</span>
+            <button onclick="switchPage('dashboard')" id="mobTab-dashboard" class="nav-tab-active kawaii-border-sm rounded-2xl py-2.5 flex items-center justify-center bg-white text-chibi-brown cursor-pointer" title="Dashboard Utama" aria-label="Dashboard Utama">
+                <span class="text-xl">🏠</span>
             </button>
-            <button onclick="switchPage('tasbih')" id="mobTab-tasbih" class="kawaii-border-sm rounded-2xl py-2 flex flex-col items-center justify-center bg-white text-chibi-brown">
-                <span class="text-lg">📿</span>
-                <span class="font-cute text-xs mt-0.5">Tasbih & Doa</span>
+            <button onclick="switchPage('tasbih')" id="mobTab-tasbih" class="kawaii-border-sm rounded-2xl py-2.5 flex items-center justify-center bg-white text-chibi-brown cursor-pointer" title="Tasbih & Doa Harian" aria-label="Tasbih & Doa Harian">
+                <span class="text-xl">📿</span>
             </button>
         </div>
     </nav>
